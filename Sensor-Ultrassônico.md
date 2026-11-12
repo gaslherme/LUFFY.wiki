@@ -9,7 +9,7 @@ O sensor ultrassônico [HC-SR04](https://www.edn.com/hc-sr04-datasheet/) mede di
 ## Passo a Passo do Funcionamento
 
 O processo de medição acontece em quatro etapas muito rápidas:
-1. O Disparo: O microcontrolador envia um pulso elétrico rápido de 10 microssegundos para o pino Trig.
+1. ##O Disparo##: O microcontrolador envia um pulso elétrico rápido de 10 microssegundos para o pino Trig.
 2. A Emissão: O cilindro transmissor (marcado com um "T") emite uma rajada de 8 pulsos de som em alta frequência (40 kHz). Esse som é agudo demais para o ouvido humano escutar.
 3. O Retorno (Eco): As ondas sonoras viajam pelo ar até encontrarem um obstáculo e ricocheteiam de volta. O cilindro receptor (marcado com um "R") capta esse som que voltou.
 4. A Leitura: O pino Echo fica ligado (em nível alto) durante o tempo exato entre a saída do som e a sua volta.
